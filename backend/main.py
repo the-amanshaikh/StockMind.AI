@@ -9,6 +9,7 @@ from backtest_engine.engine import run_backtest
 from data_fetcher.news import fetch_historical_news
 from utils.taxes import calculate_indian_taxes
 from database import init_db, log_prompt, get_all_prompts, SavedPrompt
+from rag.router import router as rag_router
 from typing import List
 
 app = FastAPI(title="Stock Mindfull AI API")
@@ -21,6 +22,9 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+# Mount Financial RAG routes (/api/rag/*)
+app.include_router(rag_router)
 
 @app.on_event("startup")
 def startup_event():

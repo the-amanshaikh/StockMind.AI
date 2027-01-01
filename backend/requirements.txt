@@ -1,6 +1,7 @@
 fastapi
 uvicorn
 pydantic
+python-multipart
 pandas
 numpy
 yfinance
@@ -8,3 +9,12 @@ groq
 google-generativeai
 httpx
 python-dotenv
+
+# Financial RAG Subsystem
+pymupdf
+sentence-transformers
+chromadb
+
+# Testing
+pytest
+pytest-asyncio

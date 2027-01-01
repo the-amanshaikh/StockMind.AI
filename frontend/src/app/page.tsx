@@ -43,6 +43,12 @@ export default function Home() {
       description: "Instantly calculate exact gross vs true net profits by automatically deducting STT, GST, and broker charges from historical trades.",
       href: "/indian-tax-calculator",
       border: "hover:border-amber-500/50"
+    },
+    {
+      title: "Financial Research",
+      description: "Upload annual reports, statements, and presentations. Ask grounded questions with verifiable page-level citations powered by RAG.",
+      href: "/financial-research",
+      border: "hover:border-cyan-500/50"
     }
   ];
 
@@ -78,7 +84,7 @@ export default function Home() {
           variants={containerVariants as any}
           initial="hidden"
           animate="show"
-          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 w-full"
+          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 w-full"
         >
           {features.map((feature, idx) => (
             <motion.div key={idx} variants={itemVariants as any} className="h-full w-full">

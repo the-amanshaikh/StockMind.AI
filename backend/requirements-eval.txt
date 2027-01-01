@@ -1,0 +1,4 @@
+# Optional evaluation dependencies for RAGAS-based scoring
+# Install with: pip install -r requirements-eval.txt
+ragas
+datasets

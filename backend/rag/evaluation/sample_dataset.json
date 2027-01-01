@@ -1,0 +1,88 @@
+[
+  {
+    "id": "q1_acme_revenue_fy2025",
+    "question": "What was Acme IT Services consolidated revenue and YoY growth in FY2025?",
+    "filters": {
+      "company": "Acme IT Services",
+      "financial_year": "FY2025"
+    },
+    "expected_sources": [
+      { "doc": "acme_it_annual_report_fy2025.pdf", "page": 1 }
+    ],
+    "expected_facts": ["24,500", "9.4%"],
+    "expect_sufficient_context": true
+  },
+  {
+    "id": "q2_acme_segments_fy2025",
+    "question": "Which industry vertical grew fastest for Acme IT Services in FY2025 and what was its revenue?",
+    "filters": {
+      "company": "Acme IT Services",
+      "financial_year": "FY2025"
+    },
+    "expected_sources": [
+      { "doc": "acme_it_annual_report_fy2025.pdf", "page": 2 }
+    ],
+    "expected_facts": ["Life Sciences", "14.8%", "3,185"],
+    "expect_sufficient_context": true
+  },
+  {
+    "id": "q3_acme_fcf_dividend_fy2025",
+    "question": "What was Acme IT Services free cash flow, debt position, and total dividend per share in FY2025?",
+    "filters": {
+      "company": "Acme IT Services",
+      "financial_year": "FY2025"
+    },
+    "expected_sources": [
+      { "doc": "acme_it_annual_report_fy2025.pdf", "page": 3 }
+    ],
+    "expected_facts": ["4,210", "debt-free", "78"],
+    "expect_sufficient_context": true
+  },
+  {
+    "id": "q4_acme_fy2024_tcv",
+    "question": "What was Acme IT Services total contract value (TCV) and attrition in FY2024?",
+    "filters": {
+      "company": "Acme IT Services",
+      "financial_year": "FY2024"
+    },
+    "expected_sources": [
+      { "doc": "acme_it_annual_report_fy2024.pdf", "page": 1 }
+    ],
+    "expected_facts": ["3.2 billion", "14.3%"],
+    "expect_sufficient_context": true
+  },
+  {
+    "id": "q5_zenith_ai_risks_fy2025",
+    "question": "How much did Zenith Tech invest in generative AI platforms and what key risks did it disclose?",
+    "filters": {
+      "company": "Zenith Tech",
+      "doc_type": "investor_presentation"
+    },
+    "expected_sources": [
+      { "doc": "zenith_tech_investor_pres_fy2025.pdf", "page": 2 }
+    ],
+    "expected_facts": ["680", "North America", "cybersecurity"],
+    "expect_sufficient_context": true
+  },
+  {
+    "id": "q6_compare_margins_fy2025",
+    "question": "Compare the FY2025 revenue and operating margin of Acme IT Services and Zenith Tech.",
+    "filters": {
+      "financial_year": "FY2025"
+    },
+    "expected_sources": [
+      { "doc": "acme_it_annual_report_fy2025.pdf", "page": 1 },
+      { "doc": "zenith_tech_investor_pres_fy2025.pdf", "page": 1 }
+    ],
+    "expected_facts": ["24,500", "24.0%", "18,900", "21.5%"],
+    "expect_sufficient_context": true
+  },
+  {
+    "id": "q7_unanswerable_ceo_comp",
+    "question": "What is the exact annual compensation and stock option grant of the CEO of SolarGrid Energy in FY2020?",
+    "filters": {},
+    "expected_sources": [],
+    "expected_facts": [],
+    "expect_sufficient_context": false
+  }
+]
